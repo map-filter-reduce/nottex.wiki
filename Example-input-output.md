@@ -28,4 +28,4 @@ Ilma funktsioonita ::escape("::escape()") on keelatud ::escape(",, ja ::")
 
 ### Output:
 
-[Output file](https://github.com/NoTTeX/nottex/blob/master/src/main/resources/test.pdf)
+![Output file](https://github.com/NoTTeX/nottex/blob/master/src/main/resources/test.pdf)
